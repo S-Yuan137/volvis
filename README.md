@@ -1,6 +1,6 @@
 # VolVis
 
-**[在线查看 / Open the gallery](https://s-yuan137.github.io/volvis/)**
+**[在线查看 / Open the gallery](https://s-yuan137.github.io/volvis/)** · **[渲染器源码 / Renderer source](https://github.com/S-Yuan137/interactive_volume_renderer)**
 
 | 数据集 / Dataset | 查看 / View | 文件大小 / File size |
 | --- | --- | --- |
@@ -17,7 +17,7 @@
 
 浏览器需支持 WebGL 2 和 WebM 视频解码。Core 还需从 jsDelivr 加载渲染组件，观看时需要能访问该服务。
 
-这套高级交互渲染工具的源码将在之后公开。欢迎为 [volvis 仓库点 Star](https://github.com/S-Yuan137/volvis)，或[关注我的 GitHub](https://github.com/S-Yuan137)，获取后续更新。
+渲染器已按 Apache-2.0 开源。源码仓库提供安装说明、输入格式和真实 CoreFinder 样本，可用自己的数据生成交互式查看器。[Interactive Volume Renderer](https://github.com/S-Yuan137/interactive_volume_renderer)
 
 ## English
 
@@ -29,4 +29,4 @@ Explore and rotate interactive 3D volume renderings in your browser. The gallery
 
 Your browser needs WebGL 2 and WebM video decoding. The Core viewer also loads rendering components from jsDelivr, which must be accessible on your network.
 
-The source code for this advanced interactive rendering tool will be released in the future. [Star the volvis repository](https://github.com/S-Yuan137/volvis) or [follow me on GitHub](https://github.com/S-Yuan137) for updates.
+The renderer is open source under Apache-2.0. Find installation instructions, the input format, and real CoreFinder samples in the source repository to build a viewer for your own data. [Interactive Volume Renderer](https://github.com/S-Yuan137/interactive_volume_renderer)
