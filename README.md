@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Clump | [打开 / Open](https://s-yuan137.github.io/volvis/Clump.html) | 41.7 MiB |
 | Core | [打开 / Open](https://s-yuan137.github.io/volvis/2890cluster3Core.html) | 45.8 MiB |
-| PPV · ¹²CO(1–0) | [打开 / Open](https://s-yuan137.github.io/volvis/PPV.html) | 3.6 MiB (FITS sample) |
+| PPV · NGC 2264 | [打开 / Open](https://s-yuan137.github.io/volvis/PPV.html) | 1.4 MiB (FITS sample) |
 
 ## 中文
 
@@ -20,9 +20,9 @@ Clump 和 Core 需要 WebGL 2 和 WebM 视频解码。Core 还需从 jsDelivr �
 
 ### 查看 PPV
 
-打开 PPV 页面后，选择 **查看示例** 可载入 `14326812_U.fits` 的 ¹²CO(1–0) 观测数据及预设显示配置。也可以拖入或选择自己的未压缩 FITS 数据立方体。浏览器使用本机算力与存储生成分辨率节点，所选文件留在本机。PPV 控件默认可见，可以切换速度分箱、编辑不透明度、导出 PNG 或离线 HTML。浏览器需支持 WebGL 2、Web Workers 和 OffscreenCanvas。
+打开 PPV 页面后，选择 **查看示例** 可载入 `NGC2264_L_acorns_idx_32463_maksed_cube.fits` 的 NGC 2264 观测数据及预设显示配置。也可以拖入或选择自己的未压缩 FITS 数据立方体。浏览器使用本机算力与存储生成分辨率节点，所选文件留在本机。PPV 控件默认可见，可以切换速度分箱、编辑不透明度、导出 PNG 或离线 HTML。浏览器需支持 WebGL 2、Web Workers 和 OffscreenCanvas。
 
-感谢 Mr. Zhuangzi 提供 FITS 示例数据立方体 `14326812_U.fits`。
+感谢 Mr. Zhuangzi 提供 FITS 示例数据立方体 `NGC2264_L_acorns_idx_32463_maksed_cube.fits`。
 
 较大的数据立方体适合先用 IVR 烘焙再打包成 HTML，可调整仪器光谱分辨率、强度范围等更多参数。
 
@@ -40,9 +40,9 @@ Clump and Core require WebGL 2 and WebM video decoding. Core also loads renderin
 
 ### View PPV
 
-Choose **View example** on the PPV page to open the observed ¹²CO(1–0) cube `14326812_U.fits` with its preset display settings. You can also select or drop your own uncompressed FITS cube. The browser prepares the resolution nodes using your device's compute and storage. Your selected files stay on your device. PPV controls start visible. Use them to change velocity bins and opacity, and export a PNG or offline HTML. The browser needs WebGL 2, Web Workers and OffscreenCanvas.
+Choose **View example** on the PPV page to open the observed NGC 2264 cube `NGC2264_L_acorns_idx_32463_maksed_cube.fits` with its preset display settings. You can also select or drop your own uncompressed FITS cube. The browser prepares the resolution nodes using your device's compute and storage. Your selected files stay on your device. PPV controls start visible. Use them to change velocity bins and opacity, and export a PNG or offline HTML. The browser needs WebGL 2, Web Workers and OffscreenCanvas.
 
-Thank you to Mr. Zhuangzi for providing the example FITS cube `14326812_U.fits`.
+Thank you to Mr. Zhuangzi for providing the example FITS cube `NGC2264_L_acorns_idx_32463_maksed_cube.fits`.
 
 For large cubes, bake and package with IVR to control more settings, including the instrumental spectral resolution and intensity range.
 
@@ -55,5 +55,5 @@ The renderer is open source under Apache-2.0. Find installation instructions, th
 Run this from the IVR checkout with IVR installed, then copy the generated `dist/PPV.html` to the VolVis repository root.
 
 ```sh
-python -m interactive_volume_renderer fits-viewer --example-fits examples/14326812_U.fits --example-settings examples/interactive-fits-viewer-2026-12-13.json --output dist/PPV.html
+python -m interactive_volume_renderer fits-viewer --example-fits examples/NGC2264_L_acorns_idx_32463_maksed_cube.fits --example-settings examples/NGC2264_L_acorns_idx_32463_viewer_settings.json --output dist/PPV.html
 ```
